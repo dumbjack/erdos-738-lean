@@ -11,9 +11,9 @@ project:
     contributes only the compactness bridge and target statement alignment; it does
     not claim authorship of `GS.gyarfas_sumner`.
   authors:
-    - "Hong Haomiao"
+    - "洪浩淼 (Hong Haomiao)"
   responsible_maintainers:
-    - "Hong Haomiao"
+    - "洪浩淼 (Hong Haomiao)"
   license: Apache-2.0
 
 classification:
@@ -71,11 +71,12 @@ automation:
   methods:
     - method: agent
       tool_setup: >-
-        AI-assisted Lean 4 bridge formalization, import pruning, and local multi-kernel
+        AI-generated Lean 4 bridge formalization, import pruning, and local multi-kernel
         verification (`lake build --wfail`, `leanchecker --fresh`, `con-ron`, `nanoda_bin`).
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed."
 
 review:
-  status: author-verified
+  status: "Machine-checked; no independent human mathematical review claimed"
   notes: >-
     Verified locally on Lean 4.36.0 (Mathlib fc4f59e5, GyarfasSumner 403d60e4) on
     2026-12-18: native `lake build` passed (2746 jobs, 0 errors/warnings),
